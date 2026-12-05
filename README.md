@@ -3,7 +3,7 @@
 Proyecto final de la asignatura **Inteligencia Artificial y su Ética** (Maestría en Inteligencia Artificial, TecNM – Instituto Tecnológico de Hermosillo).
 Actividad 25 · Tema 4.5, Minería de datos.
 
-**Autor:** Pablo Sau Soto (M90330379)
+**Autor:** Pablo Sau Soto
 
 ## Qué hace
 

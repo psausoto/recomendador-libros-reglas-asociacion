@@ -1,7 +1,7 @@
 """Recomendación de libros basada en reglas de asociación.
 
 Proyecto final · Inteligencia Artificial y su Ética · Actividad 25 (Tema 4.5)
-Pablo Sau Soto · M90330379 · Maestría en IA, TecNM – Instituto Tecnológico de Hermosillo
+Pablo Sau Soto · Maestría en IA, TecNM – Instituto Tecnológico de Hermosillo
 
 Versión script del cuaderno PSS_Proyecto_Act25_Recomendador_Libros.ipynb.
 Las figuras se guardan como PNG y se muestran en ventanas (cerrar cada ventana para continuar).
@@ -11,7 +11,7 @@ Las figuras se guardan como PNG y se muestran en ventanas (cerrar cada ventana p
 # # Recomendación de libros basada en reglas de asociación
 #
 # **Proyecto final · Inteligencia Artificial y su Ética · Actividad 25 (Tema 4.5, Minería de datos)**
-# Pablo Sau Soto · No. de control M90330379 · Maestría en Inteligencia Artificial, TecNM – Instituto Tecnológico de Hermosillo
+# Pablo Sau Soto · Maestría en Inteligencia Artificial, TecNM – Instituto Tecnológico de Hermosillo
 #
 # **Contexto.** Una librería en línea quiere recomendar libros según lo que el cliente tiene en su carrito.
 #
